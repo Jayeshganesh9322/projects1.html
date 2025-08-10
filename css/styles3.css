@@ -1,0 +1,64 @@
+.body{
+    background-color: ;
+}
+.posi{
+            width: 500px;
+            white-space: 50px;
+            position: sticky;
+            top: 0px;
+            border: 2px solid red;
+            font-size: 30px;
+            text-align: right;
+        }
+        .nav{
+            height: 90px;
+            left: 50px;
+            font-size: 20px;
+            background-color: rgb(255, 255, 255);
+            border: 2px solid rgb(227, 76, 111);
+            text-decoration-color: rgb(62, 144, 210);
+        }
+        .div3{
+            height: 200px;
+            width: 450px;
+            position: fixed;
+            right: 50px;
+            bottom: 120px;
+        }
+        .logo{
+            width: 209px;
+            height: 80px;
+        }
+        .h11{
+            text-align: center;
+            background-color: rgb(227, 241, 198);
+            color: rgb(100, 31, 239);
+        }
+        .h1{
+            font-size: 50px;
+            color: rgb(0, 0, 0);
+        }
+        .h3{
+            font-size: 30px;
+            color: rgb(98, 0, 86);
+
+        }
+       .img1{
+        width: 500px;
+        height: 500px;
+       }
+       .m1{
+        height: 15opx;
+        width: 180px;
+        size: 60px;
+       }
+       .images{
+        width: 700px;
+        height: px;
+       }
+       .imac{
+        width: 60px;
+        height: 60px;
+
+       }
+        
