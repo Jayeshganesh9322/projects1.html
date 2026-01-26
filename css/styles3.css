@@ -8,9 +8,11 @@
             top: 0px;
             border: 2px solid red;
             font-size: 30px;
-            text-align: right;
+            text-align: center;
+            justify-content: center;
         }
         .nav{
+            justify-content: center;
             height: 90px;
             left: 50px;
             font-size: 20px;
@@ -60,5 +62,8 @@
         width: 60px;
         height: 60px;
 
+       }
+       .head{
+        justify-content: center;
        }
         
